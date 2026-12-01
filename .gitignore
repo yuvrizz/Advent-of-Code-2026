@@ -1,0 +1,14 @@
+# Ignore files without extensions
+*
+!*/
+
+# Keep source files and other required files
+!*.cpp
+!*.h
+!*.hpp
+!*.txt
+!*.md
+!.gitignore
+
+# macOS debug files
+*.dSYM/
